@@ -1,5 +1,6 @@
 # 自定义代理
 DOMAIN-SUFFIX,interactivebrokers.com.hk
+DOMAIN-KEYWORD,sidestore
 
 #googleplay
 DOMAIN-SUFFIX,services.googleapis.cn
